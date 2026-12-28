@@ -1,1 +1,1 @@
-# fitness_hub
+# fitness-hub
